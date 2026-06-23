@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-50: #fdf8e8;
+  --color-gold-100: #f9efc4;
+  --color-gold-200: #f3df8c;
+  --color-gold-300: #edcf54;
+  --color-gold-400: #d4a82d;
+  --color-gold-500: #b8901a;
+  --color-gold-600: #9a7714;
+  --color-gold-700: #7c5f12;
+  --color-gold-800: #5d4710;
+  --color-gold-900: #3e2f0b;
+  --color-cream-50: #fffdf6;
+  --color-cream-100: #fff8e8;
+  --color-cream-200: #fef0d0;
+  --color-cream-300: #fde4b0;
+  --color-cream-400: #fcd490;
+  --color-cream-500: #f2c06a;
+  --color-cream-600: #d9a34a;
+  --color-beige-50: #faf6f0;
+  --color-beige-100: #f5ede0;
+  --color-beige-200: #ead9c0;
+  --color-beige-300: #dbc09b;
+  --color-beige-400: #c9a37a;
+  --color-beige-500: #b8895d;
+  --color-beige-600: #a07047;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Arabic font support */
+html[dir="rtl"] {
+  font-family: 'Segoe UI', 'Traditional Arabic', 'Tahoma', sans-serif;
+}
+
+/* Smooth transitions for language switch */
+body {
+  transition: background-color 0.3s ease;
+}

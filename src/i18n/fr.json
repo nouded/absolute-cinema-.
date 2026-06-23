@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "products": "Produits",
+    "gallery": "Galerie",
+    "whyUs": "Pourquoi Nous",
+    "reviews": "Avis",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Baklawa Tunisienne Authentique",
+    "subtitle": "Des générations d'expertise dans chaque bouchée",
+    "description": "Fabriqués à la main avec des ingrédients premium, nos pâtisseries traditionnelles apportent le riche héritage de la Tunisie à votre table.",
+    "cta": "Commander",
+    "learnMore": "Découvrez Notre Histoire"
+  },
+  "about": {
+    "title": "Notre Héritage",
+    "subtitle": "Une tradition familiale transmise depuis des générations",
+    "description": "Chez Baklawa Heritage, nous mettons tout notre cœur dans chaque pâtisserie. Utilisant des recettes ancestrales transmises par notre famille, nous créons des douceurs tunisiennes authentiques qui capturent l'essence de la célébration. Chaque pièce est fabriquée à la main avec des ingrédients premium.",
+    "feature1": "Ingrédients Premium",
+    "feature1Desc": "Les meilleurs noix, miel et épices",
+    "feature2": "Excellence Artisanale",
+    "feature2Desc": "Chaque pièce faite avec soin par des artisans qualifiés",
+    "feature3": "Générations de Tradition",
+    "feature3Desc": "Recettes familiales perfectionnées depuis des décennies"
+  },
+  "products": {
+    "title": "Notre Baklawa Signature",
+    "subtitle": "Découvrez notre gamme de délices traditionnels",
+    "fosdo9": "Fosdo9",
+    "fosdo9Desc": "Notre sélection premium — layered with finest nuts and delicate syrup, un véritable chef-d'œuvre",
+    "assorted": "Baklawa Assortie",
+    "assortedDesc": "Un mélange délicieux de formes et saveurs traditionnelles, parfait pour partager",
+    "wedding": "Plateau de Mariage",
+    "weddingDesc": "Présentation élégante pour votre jour spécial, personnalisable selon vos goûts",
+    "gift": "Boîte Cadeau",
+    "giftDesc": "Assortiment magnifiquement emballé, idéal pour offrir",
+    "startingAt": "À partir de",
+    "perKg": "DT/kg"
+  },
+  "gallery": {
+    "title": "Galerie",
+    "subtitle": "Un aperçu de notre savoir-faire"
+  },
+  "whyUs": {
+    "title": "Pourquoi Nous Choisir",
+    "subtitle": "Ce qui distingue Baklawa Heritage",
+    "quality": "Qualité Premium",
+    "qualityDesc": "Nous utilisons uniquement les meilleurs ingrédients de fournisseurs de confiance",
+    "authentic": "100% Authentique",
+    "authenticDesc": "Recettes tunisiennes traditionnelles transmises depuis des générations",
+    "fresh": "Toujours Frais",
+    "freshDesc": "Fabriqué sur commande, garantissant la fraîcheur à chaque livraison",
+    "customization": "Commandes Personnalisées",
+    "customizationDesc": "Plateaux personnalisés et boîtes cadeaux pour toute occasion"
+  },
+  "reviews": {
+    "title": "Ce Que Disent Nos Clients",
+    "subtitle": "Témoignages de nos clients",
+    "review1": "La meilleure Baklawa que j'ai mangée en dehors de la Tunisie ! Un goût authentique qui rappelle des souvenirs.",
+    "review1Author": "Ahmed K.",
+    "review2": "J'ai commandé le plateau de mariage pour notre célébration — une présentation magnifique et tout le monde a adoré !",
+    "review2Author": "Linda M.",
+    "review3": "Le Fosdo9 est incroyable. L'équilibre parfait entre les noix et la douceur. Mon choix pour les occasions spéciales.",
+    "review3Author": "Karim B."
+  },
+  "contact": {
+    "title": "Contactez-Nous",
+    "subtitle": "Nous serions ravis de vous entendre",
+    "name": "Votre Nom",
+    "phone": "Numéro de Téléphone",
+    "message": "Votre Message",
+    "submit": "Envoyer",
+    "whatsapp": "Commander via WhatsApp",
+    "address": "Tunis, Tunisie",
+    "email": "info@baklawaheritage.tn",
+    "success": "Message envoyé avec succès ! Nous vous répondrons bientôt."
+  },
+  "footer": {
+    "rights": "© 2026 Baklawa Heritage. Tous droits réservés.",
+    "followUs": "Suivez-Nous",
+    "quickLinks": "Liens Rapides"
+  }
+}
