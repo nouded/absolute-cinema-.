@@ -1,29 +1,28 @@
 import { useTranslation } from 'react-i18next';
+import fosdo9Img from '../assets/baklawet-fosdo9.png';
+import boufriwaImg from '../assets/baklawet-boufriwa.png';
+import a7rafImg from '../assets/baklawet-a7raf.png';
 
 const products = [
   {
     key: 'fosdo9',
-    emoji: '⭐',
-    price: '40',
-    bgClass: 'from-gold-100 via-cream-100 to-gold-50',
+    image: fosdo9Img,
+    price: '45',
   },
   {
-    key: 'assorted',
-    emoji: '🥮',
-    price: '30',
-    bgClass: 'from-beige-100 via-cream-50 to-beige-50',
+    key: 'boufriwa',
+    image: boufriwaImg,
+    price: '38',
+  },
+  {
+    key: 'a7raf',
+    image: a7rafImg,
+    price: '32',
   },
   {
     key: 'wedding',
-    emoji: '💍',
+    image: fosdo9Img, // Fallback to fosdo9 for wedding tray visual
     price: '35',
-    bgClass: 'from-gold-50 via-cream-100 to-beige-50',
-  },
-  {
-    key: 'gift',
-    emoji: '🎁',
-    price: '28',
-    bgClass: 'from-cream-50 via-gold-50 to-beige-100',
   },
 ];
 
@@ -31,51 +30,58 @@ export default function FeaturedProducts() {
   const { t } = useTranslation();
 
   return (
-    <section id="products" className="py-20 md:py-28 bg-gradient-to-b from-white to-cream-50">
+    <section id="products" className="py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold text-gold-700 mb-4">
+          <h2 className="text-3xl md:text-5xl font-serif font-bold text-brown-dark mb-4">
             {t('products.title')}
           </h2>
-          <p className="text-lg text-gold-500 font-medium mb-6">
+          <p className="text-lg text-gold-600 font-sans font-medium mb-6">
             {t('products.subtitle')}
           </p>
-          <div className="w-24 h-1 bg-gold-300 mx-auto rounded-full"></div>
+          <div className="w-24 h-1 bg-gold-500 mx-auto rounded-full"></div>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {products.map((product) => (
             <div
               key={product.key}
-              className={`group bg-gradient-to-br ${product.bgClass} rounded-2xl p-6 md:p-8 border border-beige-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center`}
+              className="group bg-white rounded-3xl overflow-hidden border border-beige hover:shadow-2xl transition-all duration-500 hover:-translate-y-2"
             >
-              <div className="text-5xl mb-4 group-hover:scale-110 transition-transform duration-300">
-                {product.emoji}
+              <div className="aspect-square overflow-hidden relative">
+                <img 
+                  src={product.image} 
+                  alt={t(`products.${product.key}`)}
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors"></div>
               </div>
 
-              <h3 className="text-xl font-bold text-gold-700 mb-3">
-                {t(`products.${product.key}`)}
-              </h3>
+              <div className="p-6 text-center space-y-4">
+                <h3 className="text-xl font-serif font-bold text-brown-dark">
+                  {t(`products.${product.key}`)}
+                </h3>
 
-              <p className="text-beige-500 text-sm mb-4 leading-relaxed">
-                {t(`products.${product.key}Desc`)}
-              </p>
+                <p className="text-brown-light/80 text-sm font-sans leading-relaxed min-h-[40px]">
+                  {t(`products.${product.key}Desc`)}
+                </p>
 
-              <div className="border-t border-beige-200 pt-4 mt-auto">
-                <p className="text-xs text-beige-400 uppercase tracking-wider mb-1">
-                  {t('products.startingAt')}
-                </p>
-                <p className="text-2xl font-bold text-gold-500">
-                  {product.price} <span className="text-sm font-normal">{t('products.perKg')}</span>
-                </p>
+                <div className="pt-4 border-t border-beige">
+                  <p className="text-xs text-brown-light opacity-60 uppercase tracking-widest mb-1">
+                    {t('products.startingAt')}
+                  </p>
+                  <p className="text-2xl font-sans font-bold text-gold-600">
+                    {product.price} <span className="text-sm font-normal">{t('products.perKg')}</span>
+                  </p>
+                </div>
+
+                <a
+                  href="#contact"
+                  className="inline-block w-full py-3 bg-brown-light hover:bg-brown-dark text-white font-sans font-bold rounded-xl transition-all shadow-md"
+                >
+                  {t('hero.cta')}
+                </a>
               </div>
-
-              <a
-                href="#contact"
-                className="mt-4 inline-block w-full px-4 py-2.5 bg-gold-500 hover:bg-gold-600 text-white text-sm font-semibold rounded-full transition-all"
-              >
-                {t('hero.cta')}
-              </a>
             </div>
           ))}
         </div>

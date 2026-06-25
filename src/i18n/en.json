@@ -9,16 +9,16 @@
     "contact": "Contact"
   },
   "hero": {
-    "title": "Authentic Tunisian Baklawa",
-    "subtitle": "Generations of expertise in every bite",
-    "description": "Handcrafted with premium ingredients, our traditional pastries bring the rich heritage of Tunisia to your table.",
+    "title": "Authentic Tunisian Heritage in Every Bite",
+    "subtitle": "Handmade Baklawa crafted with generations of expertise.",
+    "description": "Using time-honored recipes passed down through our family, we create authentic Tunisian sweets that capture the essence of celebration.",
     "cta": "Order Now",
-    "learnMore": "Discover Our Story"
+    "learnMore": "Our Story"
   },
   "about": {
     "title": "Our Heritage",
     "subtitle": "A family tradition spanning generations",
-    "description": "At Baklawa Heritage, we pour our heart into every pastry. Using time-honored recipes passed down through our family, we create authentic Tunisian sweets that capture the essence of celebration. Every piece is handcrafted with premium ingredients — from finest nuts to pure honey — ensuring each bite tells a story of tradition and love.",
+    "description": "At Baklawa Heritage, we pour our heart into every pastry. Every piece is handcrafted with premium ingredients — from the finest nuts to pure honey — ensuring each bite tells a story of tradition and love. Our commitment to quality has been our cornerstone since 1985.",
     "feature1": "Premium Ingredients",
     "feature1Desc": "Only the finest nuts, honey, and spices",
     "feature2": "Handcrafted Excellence",
@@ -29,14 +29,16 @@
   "products": {
     "title": "Our Signature Baklawa",
     "subtitle": "Discover our range of traditional delights",
-    "fosdo9": "Fosdo9",
-    "fosdo9Desc": "Our premium selection — layered with finest nuts and delicate syrup, a true masterpiece",
-    "assorted": "Assorted Baklawa",
-    "assortedDesc": "A delightful mix of traditional shapes and flavors, perfect for sharing",
+    "fosdo9": "Baklawet Fosdo9",
+    "fosdo9Desc": "Our premium selection — layered with finest pistachios and delicate syrup, a true masterpiece.",
+    "boufriwa": "Baklawet Boufriwa",
+    "boufriwaDesc": "Rich hazelnut baklawa, a crunchy and flavorful traditional favorite.",
+    "a7raf": "Baklawet A7raf",
+    "a7rafDesc": "Traditional almond baklawa, perfectly balanced and elegantly presented.",
     "wedding": "Wedding Tray",
-    "weddingDesc": "Elegant presentation for your special day, customizable to your taste",
+    "weddingDesc": "Elegant presentation for your special day, customizable to your taste.",
     "gift": "Gift Box",
-    "giftDesc": "Beautifully packaged assortment, ideal for gifting",
+    "giftDesc": "Beautifully packaged assortment, ideal for gifting.",
     "startingAt": "Starting at",
     "perKg": "DT/kg"
   },
@@ -48,18 +50,18 @@
     "title": "Why Choose Us",
     "subtitle": "What sets Baklawa Heritage apart",
     "quality": "Premium Quality",
-    "qualityDesc": "We use only the finest ingredients sourced from trusted suppliers",
+    "qualityDesc": "We use only the finest ingredients sourced from trusted suppliers.",
     "authentic": "100% Authentic",
-    "authenticDesc": "Traditional Tunisian recipes passed down through generations",
+    "authenticDesc": "Traditional Tunisian recipes passed down through generations.",
     "fresh": "Always Fresh",
-    "freshDesc": "Made to order, ensuring freshness in every delivery",
+    "freshDesc": "Made to order, ensuring freshness in every delivery.",
     "customization": "Custom Orders",
-    "customizationDesc": "Personalized trays and gift boxes for any occasion"
+    "customizationDesc": "Personalized trays and gift boxes for any occasion."
   },
   "reviews": {
     "title": "What Our Customers Say",
     "subtitle": "Words of appreciation from our cherished clients",
-    "review1": "The best Baklawa I've ever had outside of Tunisia! Truly authentic taste that brings back memories.",
+    "review1": "The best Baklawa I've ever had! Truly authentic taste that brings back memories of Sousse.",
     "review1Author": "Ahmed K.",
     "review2": "Ordered the wedding tray for our celebration — absolutely stunning presentation and everyone loved it!",
     "review2Author": "Linda M.",
@@ -74,13 +76,16 @@
     "message": "Your Message",
     "submit": "Send Message",
     "whatsapp": "Order via WhatsApp",
-    "address": "Tunis, Tunisia",
+    "address": "Sousse, Tunisia",
     "email": "info@baklawaheritage.tn",
-    "success": "Message sent successfully! We'll get back to you soon."
+    "success": "Message sent successfully! We'll get back to you soon.",
+    "whatsappNumber": "+216 96 401 578"
   },
   "footer": {
     "rights": "© 2026 Baklawa Heritage. All rights reserved.",
     "followUs": "Follow Us",
-    "quickLinks": "Quick Links"
+    "quickLinks": "Quick Links",
+    "facebook": "https://www.facebook.com/baklawa.sousse/",
+    "instagram": "https://www.instagram.com/halawiyet_essahel/"
   }
 }
