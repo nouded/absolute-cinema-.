@@ -1,49 +1,95 @@
+import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import fosdo9Img from '../assets/baklawet-fosdo9.png';
-import boufriwaImg from '../assets/baklawet-boufriwa.png';
-import a7rafImg from '../assets/baklawet-a7raf.png';
-import heroImg from '../assets/hero-baklawa.png';
+import heroV1 from '../assets/images/hero-baklawa-v1.webp';
+import heroV2 from '../assets/images/hero-baklawa-v2.webp';
+import hthumb from '../assets/images/hero-baklawa-thumb.webp';
+import fosdo9V1 from '../assets/images/baklawet-fosdo9-v1.webp';
+import fosdo9V2 from '../assets/images/baklawet-fosdo9-v2.webp';
+import fosdo9 from '../assets/images/baklawet-fosdo9.webp';
+import fthumb from '../assets/images/baklawet-fosdo9-thumb.webp';
+import boufriwaV1 from '../assets/images/baklawet-boufriwa-v1.webp';
+import boufriwaV2 from '../assets/images/baklawet-boufriwa-v2.webp';
+import boufriwa from '../assets/images/baklawet-boufriwa.webp';
+import bthumb from '../assets/images/baklawet-boufriwa-thumb.webp';
+import a7rafV1 from '../assets/images/baklawet-a7raf-v1.webp';
+import a7rafV2 from '../assets/images/baklawet-a7raf-v2.webp';
+import a7raf from '../assets/images/baklawet-a7raf.webp';
+import athumb from '../assets/images/baklawet-a7raf-thumb.webp';
 
 const galleryItems = [
-  { img: fosdo9Img, label: 'Baklawet Fosdo9' },
-  { img: boufriwaImg, label: 'Baklawet Boufriwa' },
-  { img: a7rafImg, label: 'Baklawet A7raf' },
-  { img: heroImg, label: 'Traditional Presentation' },
-  { img: fosdo9Img, label: 'Premium Selection' },
-  { img: a7rafImg, label: 'Handcrafted Detail' },
+  { full: heroV1, thumb: hthumb, label: 'Assortment Platter' },
+  { full: fosdo9, thumb: fthumb, label: 'Premium Pistachio — Fosdo9' },
+  { full: boufriwaV1, thumb: bthumb, label: 'Hazelnut Rolls — Boufriwa' },
+  { full: a7rafV1, thumb: athumb, label: 'Traditional Almond — A7raf' },
+  { full: heroV2, thumb: hthumb, label: 'Golden Baklawa Display' },
+  { full: fosdo9V1, thumb: fthumb, label: 'Pistachio Close-up' },
+  { full: boufriwaV2, thumb: bthumb, label: 'Hazelnut Detail' },
+  { full: a7rafV2, thumb: athumb, label: 'Almond Pieces' },
+  { full: fosdo9V2, thumb: fthumb, label: 'Fosdo9 Layers' },
 ];
+
+function LazyImage({ full, thumb, label }) {
+  const imgRef = useRef(null);
+  const [loaded, setLoaded] = useState(false);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          const img = imgRef.current;
+          if (img) {
+            img.src = full;
+            img.onload = () => setLoaded(true);
+          }
+          observer.unobserve(entry.target);
+        }
+      },
+      { rootMargin: '200px 0px', threshold: 0.01 }
+    );
+
+    if (imgRef.current) observer.observe(imgRef.current);
+    return () => observer.disconnect();
+  }, [full]);
+
+  return (
+    <div className="group relative bg-[#FFFDD0] rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 border border-[#D4AF37]/10">
+      <div className="aspect-square overflow-hidden">
+        <img
+          ref={imgRef}
+          src={thumb}
+          data-full={full}
+          alt={label}
+          className={`w-full h-full object-cover transition-all duration-500 ${
+            loaded ? 'opacity-100 scale-100' : 'opacity-60 scale-95'
+          } group-hover:scale-105`}
+        />
+      </div>
+      <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+        <p className="text-white font-semibold text-sm">{label}</p>
+      </div>
+    </div>
+  );
+}
 
 export default function Gallery() {
   const { t } = useTranslation();
 
   return (
-    <section id="gallery" className="py-24 bg-beige/10">
+    <section id="gallery" className="py-20 md:py-28 bg-[#FFFDD0]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-serif font-bold text-brown-dark mb-4">
+          <h2 className="text-3xl md:text-5xl font-bold text-[#8B4513] mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
             {t('gallery.title')}
           </h2>
-          <p className="text-lg text-gold-600 font-sans font-medium mb-6">
+          <p className="text-lg text-[#D4AF37] font-medium mb-6">
             {t('gallery.subtitle')}
           </p>
-          <div className="w-24 h-1 bg-gold-500 mx-auto rounded-full"></div>
+          <div className="w-24 h-1 bg-[#D4AF37] mx-auto rounded-full"></div>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
           {galleryItems.map((item, index) => (
-            <div
-              key={index}
-              className="group relative bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 border border-beige aspect-square"
-            >
-              <img 
-                src={item.img} 
-                alt={item.label}
-                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-brown-dark/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
-                <p className="text-white font-sans font-bold text-lg tracking-wide">{item.label}</p>
-              </div>
-            </div>
+            <LazyImage key={index} full={item.full} thumb={item.thumb} label={item.label} />
           ))}
         </div>
       </div>

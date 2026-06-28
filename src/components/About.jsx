@@ -1,63 +1,65 @@
 import { useTranslation } from 'react-i18next';
+import fosdo9Img from '../assets/images/baklawet-fosdo9.webp';
 
 export default function About() {
   const { t } = useTranslation();
 
+  const features = [
+    {
+      icon: '🌰',
+      title: t('about.feature1'),
+      desc: t('about.feature1Desc'),
+    },
+    {
+      icon: '👩‍🍳',
+      title: t('about.feature2'),
+      desc: t('about.feature2Desc'),
+    },
+    {
+      icon: '📜',
+      title: t('about.feature3'),
+      desc: t('about.feature3Desc'),
+    },
+  ];
+
   return (
-    <section id="about" className="py-24 bg-cream text-brown-light overflow-hidden">
+    <section id="about" className="py-20 md:py-28 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col lg:flex-row items-center gap-16">
-          {/* Text Content */}
-          <div className="lg:w-1/2 space-y-8">
-            <div className="space-y-4">
-              <h2 className="text-4xl md:text-5xl font-serif font-bold text-brown-dark">
-                {t('about.title')}
-              </h2>
-              <h3 className="text-xl md:text-2xl font-sans font-semibold text-gold-600 italic">
-                {t('about.subtitle')}
-              </h3>
-              <div className="w-20 h-1.5 bg-gold-500 rounded-full"></div>
+        <div className="text-center mb-16">
+          <h2 className="text-3xl md:text-5xl font-bold text-[#8B4513] mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
+            {t('about.title')}
+          </h2>
+          <p className="text-lg text-[#D4AF37] font-medium mb-6">
+            {t('about.subtitle')}
+          </p>
+          <div className="w-24 h-1 bg-[#D4AF37] mx-auto rounded-full"></div>
+        </div>
+
+        <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
+          <div className="relative">
+            <div className="rounded-2xl overflow-hidden shadow-lg">
+              <img src={fosdo9Img} alt="Baklawa Heritage" className="w-full h-full object-cover aspect-square" />
             </div>
-            
-            <p className="text-lg md:text-xl leading-relaxed font-sans opacity-90">
+            <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-[#D4AF37]/20 rounded-full -z-10"></div>
+            <div className="absolute -top-4 -left-4 w-16 h-16 bg-[#8B4513]/10 rounded-full -z-10"></div>
+          </div>
+
+          <div>
+            <p className="text-[#8B4513]/80 text-lg leading-relaxed mb-8">
               {t('about.description')}
             </p>
 
-            <div className="grid sm:grid-cols-2 gap-8 pt-4">
-              <div className="flex items-start gap-4">
-                <div className="p-3 bg-white rounded-2xl shadow-sm text-gold-600 shrink-0">
-                  <span className="text-2xl">🍯</span>
+            <div className="space-y-6">
+              {features.map((feature, index) => (
+                <div key={index} className="flex items-start gap-4 p-4 bg-[#FFFDD0] rounded-xl border border-[#D4AF37]/10">
+                  <span className="text-3xl flex-shrink-0">{feature.icon}</span>
+                  <div>
+                    <h3 className="font-semibold text-[#8B4513] text-lg">{feature.title}</h3>
+                    <p className="text-[#8B4513]/60 text-sm">{feature.desc}</p>
+                  </div>
                 </div>
-                <div>
-                  <h4 className="font-serif font-bold text-brown-dark text-lg">{t('about.feature1')}</h4>
-                  <p className="text-sm font-sans opacity-80">{t('about.feature1Desc')}</p>
-                </div>
-              </div>
-              <div className="flex items-start gap-4">
-                <div className="p-3 bg-white rounded-2xl shadow-sm text-gold-600 shrink-0">
-                  <span className="text-2xl">✨</span>
-                </div>
-                <div>
-                  <h4 className="font-serif font-bold text-brown-dark text-lg">{t('about.feature2')}</h4>
-                  <p className="text-sm font-sans opacity-80">{t('about.feature2Desc')}</p>
-                </div>
-              </div>
+              ))}
             </div>
-          </div>
-
-          {/* Decorative Image area */}
-          <div className="lg:w-1/2 relative">
-            <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl transform lg:rotate-3 hover:rotate-0 transition-transform duration-500">
-              <div className="aspect-[4/5] bg-gradient-to-br from-gold-100 to-beige flex items-center justify-center text-8xl md:text-9xl">
-                🥮
-              </div>
-              <div className="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-brown-dark/80 to-transparent text-white">
-                <p className="font-serif italic text-xl">Since 1985</p>
-              </div>
-            </div>
-            {/* Background elements */}
-            <div className="absolute -top-10 -right-10 w-64 h-64 bg-gold-200/30 rounded-full blur-3xl -z-0"></div>
-            <div className="absolute -bottom-10 -left-10 w-48 h-48 bg-beige/50 rounded-full blur-2xl -z-0"></div>
           </div>
         </div>
       </div>

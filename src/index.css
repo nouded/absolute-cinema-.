@@ -1,24 +1,33 @@
 @import "tailwindcss";
 
 @theme {
-  --color-gold-50: #fbf7e6;
-  --color-gold-100: #f6edcd;
-  --color-gold-200: #eedb9a;
-  --color-gold-300: #e5c968;
-  --color-gold-400: #dcb735;
-  --color-gold-500: #d4af37; /* Primary Gold */
-  --color-gold-600: #aa8c2c;
-  --color-gold-700: #7f6921;
-  --color-gold-800: #554616;
-  --color-gold-900: #2b230b;
-  
-  --color-cream: #FFFDD0;
-  --color-beige: #F5F5DC;
-  --color-brown-light: #8B4513;
-  --color-brown-dark: #5D2E0A;
-
-  --font-serif: 'Playfair Display', serif;
-  --font-sans: 'Montserrat', sans-serif;
+  --color-gold-50: #fdf8e8;
+  --color-gold-100: #f9efc4;
+  --color-gold-200: #f3df8c;
+  --color-gold-300: #edcf54;
+  --color-gold-400: #D4AF37;
+  --color-gold-500: #D4AF37;
+  --color-gold-600: #b8972e;
+  --color-gold-700: #8B6B1A;
+  --color-gold-800: #5d4710;
+  --color-gold-900: #3e2f0b;
+  --color-cream-50: #FFFDD0;
+  --color-cream-100: #FFFDD0;
+  --color-cream-200: #fef0d0;
+  --color-cream-300: #fde4b0;
+  --color-cream-400: #fcd490;
+  --color-cream-500: #f2c06a;
+  --color-cream-600: #d9a34a;
+  --color-beige-50: #F5F5DC;
+  --color-beige-100: #f5ede0;
+  --color-beige-200: #ead9c0;
+  --color-beige-300: #dbc09b;
+  --color-beige-400: #c9a37a;
+  --color-beige-500: #b8895d;
+  --color-beige-600: #8B4513;
+  --color-beige-700: #8B4513;
+  --color-beige-800: #5d4710;
+  --color-beige-900: #8B4513;
 }
 
 html {
@@ -26,36 +35,21 @@ html {
 }
 
 body {
-  font-family: var(--font-sans);
-  background-color: #FFFFFF;
-  color: var(--color-brown-light);
+  font-family: 'Montserrat', sans-serif;
+  color: #8B4513;
+  background: #FFFDD0;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-serif);
+  font-family: 'Playfair Display', serif;
 }
 
 /* Arabic font support */
 html[dir="rtl"] {
-  font-family: 'Segoe UI', 'Traditional Arabic', 'Tahoma', sans-serif;
+  font-family: 'Montserrat', 'Traditional Arabic', 'Tahoma', sans-serif;
 }
 
 /* Smooth transitions for language switch */
 body {
   transition: background-color 0.3s ease;
-}
-
-.animate-bounce-slow {
-  animation: bounce 3s infinite;
-}
-
-@keyframes bounce {
-  0%, 100% {
-    transform: translateY(-5%);
-    animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
-  }
-  50% {
-    transform: translateY(0);
-    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
-  }
 }
